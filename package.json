@@ -2,6 +2,7 @@
   "name": "knowledge-advisor",
   "private": true,
   "version": "0.0.0",
+  "description": "Interactive decision-flow tool for selecting knowledge source architecture in Microsoft Copilot Studio",
   "type": "module",
   "scripts": {
     "dev": "vite",
